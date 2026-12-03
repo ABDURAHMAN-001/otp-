@@ -1,8 +1,8 @@
 function getOtp(digits){
     
     let otp = ''
-    let num = Math.floor(Math.random() * 10)
     for(let i = 0 ; i < 4 ; i++){
+        let num = Math.floor(Math.random() * 10)
 
 otp += num
 }

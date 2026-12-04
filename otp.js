@@ -28,5 +28,3 @@ function adTenNumbrs(a,b,...rest){
     
     
     
-    console.log(rest)
-    
